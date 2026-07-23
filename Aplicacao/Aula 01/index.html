@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard de Sensores IoT</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-brand">
+      <span class="logo">📡</span>
+      <h1>IoT Monitor</h1>
+    </div>
+    <div class="status-indicador status-online" id="status-conexao">
+      <span class="dot"></span> Online
+    </div>
+  </header>
+
+  <main class="main-container">
+    
+    <section class="controles-section">
+      <div class="control-group">
+        <label for="filtro-tipo">Filtrar por Tipo:</label>
+        <select id="filtro-tipo">
+          <option value="Todos">Todos</option>
+          <option value="Temperatura">Temperatura</option>
+          <option value="Umidade">Umidade</option>
+          <option value="Pressão">Pressão</option>
+        </select>
+      </div>
+
+      <button id="btn-atualizar" class="btn-primary">
+        🔄 Atualizar Dados
+      </button>
+    </section>
+
+    <section class="grid-section">
+      <div id="sensores-container" class="sensores-grid">
+        
+        <article class="card-sensor">
+          <div class="card-sensor-header">
+            <span class="sensor-tipo">Temperatura</span>
+            <span class="sensor-id">#SN-001</span>
+          </div>
+          <div class="card-sensor-body">
+            <div class="sensor-valor">24.5 °C</div>
+          </div>
+          <div class="card-sensor-footer">
+            <button class="btn-historico">Histórico</button>
+          </div>
+        </article>
+
+        <article class="card-sensor card-alerta">
+          <div class="card-sensor-header">
+            <span class="sensor-tipo">Pressão</span>
+            <span class="sensor-id">#SN-002</span>
+          </div>
+          <div class="card-sensor-body">
+            <div class="sensor-valor">1080 hPa</div>
+          </div>
+          <div class="card-sensor-footer">
+            <button class="btn-historico">Histórico</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Dashboard IoT. Todos os direitos reservados.</p>
+    <p>Última atualização: <span id="timestamp">--:--:--</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
