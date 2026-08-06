@@ -4,81 +4,144 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dashboard de Sensores IoT</title>
-  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="header">
-    <div class="header-brand">
-      <span class="logo">📡</span>
-      <h1>IoT Monitor</h1>
-    </div>
-    <div class="status-indicador status-online" id="status-conexao">
-      <span class="dot"></span> Online
-    </div>
-  </header>
+<div class="app-container">
+  <div class="main-content">
+    <header class="header">
+      <div class="header-brand">
+        <span class="logo">📡</span>
+        <h1>IoT Monitor</h1>
+      </div>
+      <div class="status-indicador status-online" id="status-conexao">
+        <span class="dot"></span> Online
+      </div>
+    </header>
 
-  <main class="main-container">
-    
-    <section class="controles-section">
-      <div class="control-group">
-        <label for="filtro-tipo">Filtrar por Tipo:</label>
-        <select id="filtro-tipo">
-          <option value="Todos">Todos</option>
-          <option value="Temperatura">Temperatura</option>
-          <option value="Umidade">Umidade</option>
-          <option value="Pressão">Pressão</option>
-        </select>
+    <main class="main-container">
+      <section class="controles-section">
+        <div class="control-group">
+          <label for="filtro-tipo">Filtrar por Tipo:</label>
+          <select id="filtro-tipo">
+            <option value="Todos">Todos</option>
+            <option value="Temperatura">Temperatura</option>
+            <option value="Umidade">Umidade</option>
+            <option value="Pressão">Pressão</option>
+          </select>
+        </div>
+        <button id="btn-atualizar" class="btn-primary">🔄 Atualizar Dados</button>
+      </section>
+
+      <section class="grid-section">
+        <div id="sensores-container" class="sensores-grid">
+          <article class="card-sensor">
+            <div class="card-sensor-header">
+              <span class="sensor-tipo">Temperatura</span>
+              <span class="sensor-id">#SN-001</span>
+            </div>
+            <div class="card-sensor-body">
+              <div class="sensor-valor">24.5 °C</div>
+            </div>
+            <div class="card-sensor-footer">
+              <button class="btn-historico">Histórico</button>
+            </div>
+          </article>
+          <article class="card-sensor card-alerta">
+            <div class="card-sensor-header">
+              <span class="sensor-tipo">Pressão</span>
+              <span class="sensor-id">#SN-002</span>
+            </div>
+            <div class="card-sensor-body">
+              <div class="sensor-valor">1080 hPa</div>
+            </div>
+            <div class="card-sensor-footer">
+              <button class="btn-historico">Histórico</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Dashboard IoT. Todos os direitos reservados.</p>
+      <p>Última atualização: <span id="timestamp">--:--:--</span></p>
+    </footer>
+  </div>
+
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <aside class="sidebar" id="sidebar-historico">
+    <div class="sidebar-header">
+      <div class="sidebar-header-info">
+        <h2>📊 Histórico</h2>
+        <div class="sensor-sub">
+          Sensor: <span id="sidebar-sensor-nome">--</span> · 
+          Tipo: <span id="sidebar-sensor-tipo">--</span>
+        </div>
+      </div>
+      <button class="btn-close-sidebar" id="btn-fechar-sidebar">✕</button>
+    </div>
+
+    <div class="sidebar-body" id="sidebar-body">
+      <div class="sensor-stats" id="sensor-stats">
+        <div class="sensor-stat">
+          <div class="stat-label">Valor Atual</div>
+          <div class="stat-value" id="stat-valor-atual">--</div>
+        </div>
+        <div class="sensor-stat">
+          <div class="stat-label">Status</div>
+          <div class="stat-value" id="stat-status">--</div>
+        </div>
+        <div class="sensor-stat">
+          <div class="stat-label">Mínimo</div>
+          <div class="stat-value" id="stat-minimo">--</div>
+        </div>
+        <div class="sensor-stat">
+          <div class="stat-label">Máximo</div>
+          <div class="stat-value" id="stat-maximo">--</div>
+        </div>
       </div>
 
-      <button id="btn-atualizar" class="btn-primary">
-        🔄 Atualizar Dados
-      </button>
-    </section>
+      <ul class="historico-lista" id="historico-lista">
+        <li class="historico-vazio">Carregando histórico...</li>
+      </ul>
+    </div>
 
-    <section class="grid-section">
-      <div id="sensores-container" class="sensores-grid">
-        
-        <article class="card-sensor">
-          <div class="card-sensor-header">
-            <span class="sensor-tipo">Temperatura</span>
-            <span class="sensor-id">#SN-001</span>
-          </div>
-          <div class="card-sensor-body">
-            <div class="sensor-valor">24.5 °C</div>
-          </div>
-          <div class="card-sensor-footer">
-            <button class="btn-historico">Histórico</button>
-          </div>
-        </article>
-
-        <article class="card-sensor card-alerta">
-          <div class="card-sensor-header">
-            <span class="sensor-tipo">Pressão</span>
-            <span class="sensor-id">#SN-002</span>
-          </div>
-          <div class="card-sensor-body">
-            <div class="sensor-valor">1080 hPa</div>
-          </div>
-          <div class="card-sensor-footer">
-            <button class="btn-historico">Histórico</button>
-          </div>
-        </article>
-
+    <div class="sidebar-footer">
+      <span class="total-registros">
+        📝 <strong id="total-registros-count">0</strong> registros
+      </span>
+      <div class="btn-group">
+        <button class="btn-secondary" id="btn-fechar-sidebar-footer">Fechar</button>
+        <button class="btn-danger" id="btn-limpar-historico">🗑️ Limpar</button>
       </div>
-    </section>
-  </main>
+    </div>
+  </aside>
 
-  <footer class="footer">
-    <p>&copy; 2026 Dashboard IoT. Todos os direitos reservados.</p>
-    <p>Última atualização: <span id="timestamp">--:--:--</span></p>
-  </footer>
+  <div class="confirm-modal-overlay" id="confirm-modal">
+    <div class="confirm-modal">
+      <div class="confirm-modal-icon">⚠️</div>
+      <h3>Limpar Histórico</h3>
+      <p>
+        Tem certeza que deseja limpar todo o histórico do sensor 
+        <strong id="confirm-sensor-nome">--</strong>?
+        <br>
+        <small style="color: var(--text-dim);">Esta ação não pode ser desfeita.</small>
+      </p>
+      <div class="btn-group">
+        <button class="btn-cancel" id="btn-confirm-cancel">Cancelar</button>
+        <button class="btn-confirm-danger" id="btn-confirm-ok">Sim, limpar tudo</button>
+      </div>
+    </div>
+  </div>
 
-  <script src="script.js"></script>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
