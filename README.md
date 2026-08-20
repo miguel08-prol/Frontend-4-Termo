@@ -1,66 +1,87 @@
 <div align="center">
 
-# 🚀 Frontend-4-Termo
+<img src="Aplicacao/Imagem/frontend.png" alt="Banner do Projeto Frontend" width="100%" style="border-radius: 15px; box-shadow: 0px 4px 20px rgba(0,0,255,0.2);">
 
-**Uma interface moderna e responsiva focada em produtividade, performance e uma excelente Experiência do Usuário (UX).**
+# <kbd> &lt; FRONTEND /&gt; </kbd>
+### A EXPERIÊNCIA QUE CONECTA
 
-![Status](https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge)
-![React](https://img.shields.io/badge/React-Próximo_Passo-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue.js-Próximo_Passo-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+*Transformamos código em interfaces intuitivas, responsivas e incríveis. Do design à interação, criamos experiências que fazem a diferença.*
+
+<br>
+
+[![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-success?style=for-the-badge&logo=github)](#)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](#)
+[![Vue3](https://img.shields.io/badge/Vue.js_3-Próximo_Passo-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)](#)
+[![React](https://img.shields.io/badge/React-Próximo_Passo-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#)
+
+---
 
 </div>
 
----
+<details>
+  <summary><b>📑 Tabela de Conteúdos (Clique para expandir)</b></summary>
+  <ol>
+    <li><a href="#-sobre-o-projeto">Sobre o Projeto</a></li>
+    <li><a href="#-nossos-pilares">Nossos Pilares</a></li>
+    <li><a href="#-stack-tecnológica">Stack Tecnológica</a></li>
+    <li><a href="#-demonstração">Demonstração</a></li>
+    <li><a href="#-como-rodar-o-projeto">Como Rodar o Projeto</a></li>
+    <li><a href="#-próximos-passos">Próximos Passos</a></li>
+  </ol>
+</details>
 
-## 👁️ Preview
-
-<div align="center">
-  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="Demonstração do Projeto" width="800" style="border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.2);">
-  <br><br>
-  <p><em>🔗 <a href="#">Acesse a demonstração ao vivo aqui!</a></em></p>
-</div>
-
----
+<br>
 
 ## 📖 Sobre o Projeto
 
-Este projeto foi criado para expandir os limites do desenvolvimento Front-End moderno. O objetivo principal é demonstrar técnicas avançadas de **CSS Grid e Flexbox**, construir um layout fiel a um design pixel-perfect do Figma e garantir uma experiência de usuário fluida em qualquer dispositivo.
-
-### ✨ Principais Funcionalidades
-
-* 📱 **Design Totalmente Responsivo:** Abordagem Mobile-First, adaptando-se perfeitamente de celulares a monitores ultrawide.
-* 🎨 **UI/UX Moderna:** Interface limpa, baseada nos princípios atuais de design e acessibilidade.
-* ⚡ **Performance:** Otimizado para carregamentos rápidos e transições de tela suaves.
-* 🌙 **Suporte a Dark Mode:** Alternância dinâmica de temas para conforto visual do usuário.
-* 🔄 **Integração de Dados:** Preparado para consumo de APIs RESTful.
+O **Frontend-4-Termo** é uma aplicação focada em extrair o máximo do desenvolvimento web moderno. Inspirado em painéis de alto desempenho e interfaces "Dark Mode" com neon, o objetivo é entregar uma UI limpa (User Interface) aliada a uma UX fluida (User Experience).
 
 ---
 
-## 🛠️ Stack Tecnológico
+## ✨ Nossos Pilares
 
-A arquitetura do projeto foi construída com as seguintes tecnologias e conceitos:
+Nossa aplicação foi construída em cima de quatro alicerces fundamentais:
 
-* 🧱 **[HTML5] - Estrutura Semântica:** Utilizado para criar uma base sólida, acessível para leitores de tela e otimizada para motores de busca (SEO).
-* 🎨 **[CSS3] - Estilização Avançada:** Responsável por toda a parte visual, utilizando CSS Grid para layouts complexos, Flexbox para alinhamentos rápidos e `@keyframes` para animações que dão vida à interface.
-* ⚡ **[JavaScript (ES6+)] - Interatividade:** Lógica de manipulação do DOM (Document Object Model), validação de formulários e controle de estados na aplicação puramente com Vanilla JS.
+> 📱 **1. Design Responsivo**  
+> Funciona em qualquer tela. Com uma abordagem *Mobile-First*, o layout se adapta magicamente de pequenos smartphones a grandes telas *ultrawide*.
 
-**🚀 O Futuro (Próximos Passos no Curso):**
-* ⚛️ **[React] - Componentização:** Em breve, a interface será refatorada utilizando React para criar componentes reutilizáveis e gerenciar o estado da aplicação de forma declarativa e escalável.
-* 🟢 **[Vue.js] - Reatividade:** Exploraremos também o ecossistema Vue.js, focando na sua curva de aprendizado amigável, diretivas poderosas e transições elegantes.
+> ⚡ **2. Alta Performance**  
+> Rápido, leve e eficiente. Código minificado, imagens otimizadas e renderização ágil para que o usuário não espere.
+
+> ♿ **3. Acessível a Todos**  
+> Para todos, sem exceção. O HTML possui marcação semântica correta, atributos ARIA e contrastes validados para leitores de tela.
+
+> 🔄 **4. Altamente Interativo**  
+> Interfaces que engajam. Feedback visual constante, animações com CSS puro (`@keyframes`) e transições suaves entre estados.
 
 ---
 
-## 📂 Estrutura do Projeto
+## 🛠️ Stack Tecnológica
 
-```text
-📦 frontend-3-termo
- ┣ 📂 assets
- ┃ ┣ 📂 css
- ┃ ┃ ┣ 📜 global.css
- ┃ ┃ ┗ 📜 layout.css
- ┃ ┣ 📂 js
- ┃ ┃ ┣ 📜 main.js
- ┃ ┃ ┗ 📜 api.js
- ┃ ┗ 📂 img
- ┣ 📜 index.html
- ┗ 📜 README.md
+O projeto adota uma progressão de aprendizado e escalabilidade. Veja nossa pilha de ferramentas atual e futura:
+
+| Tecnologia | Ícone | Função no Projeto | Status |
+|:---:|:---:|---|:---:|
+| **HTML5** | 🟧 | Marcação semântica e estruturação acessível. | 🟢 100% |
+| **CSS3** | 🟦 | Layouts avançados usando Grid, Flexbox e Variáveis CSS. | 🟢 100% |
+| **JavaScript** | 🟨 | Lógica de negócios (Vanilla JS ES6+) e manipulação de DOM. | 🟡 80% |
+| **Tailwind CSS** | 🌊 | Utilitários de estilização rápida para padronização visual. | 🟡 50% |
+| **React.js** | ⚛️ | Refatoração para criação de componentes reutilizáveis. | 🔴 Futuro |
+| **Vue.js 3** | 🟢 | Implementação de reatividade progressiva. | 🔴 Futuro |
+
+---
+
+## 💻 Como Rodar o Projeto
+
+Quer testar a interface na sua própria máquina? Siga os passos abaixo:
+
+### Pré-requisitos
+* Um navegador web moderno (Chrome, Firefox, Edge, Safari).
+* [Git](https://git-scm.com/) instalado na sua máquina (opcional, mas recomendado).
+* [VS Code](https://code.visualstudio.com/) com a extensão **Live Server** (recomendado para testes).
+
+### Instalação
+
+**1.** Clone este repositório para o seu computador:
+```bash
+git clone [https://github.com/SeuUsuario/frontend-4-termo.git](https://github.com/SeuUsuario/frontend-4-termo.git)
