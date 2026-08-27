@@ -1,71 +1,75 @@
-:host {
-  display: block;
-  min-height: 100vh;
-  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-}
-
+/* Container Principal (A página toda) */
 .page-container {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
   min-height: 100vh;
-  padding: 2rem;
+  gap: 15px;
+  padding: 15px;
   box-sizing: border-box;
-  background-color: #f8fafc;
-}
-
-.carousel-box {
-  width: 90%;
-  max-width: 1100px;
-  min-height: 220px;
-  background: linear-gradient(135deg, #2563eb, #1d4ed8);
-  color: #ffffff;
-  border-radius: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.25);
-}
-
-.cards-container {
-  display: flex;
-  justify-content: center;
-  align-items: stretch;
-  width: 90%;
-  max-width: 1100px;
-  gap: 1.5rem;
-  margin: 2rem 0;
-}
-
-.card-box {
-  flex: 1;
-  min-height: 220px;
   background-color: #ffffff;
-  border-radius: 12px;
-  border: 1px solid #e2e8f0;
-  padding: 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-family: sans-serif;
 }
 
-.card-box:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.1);
+/* 1. TOPO E RODAPÉ (Ocupam a largura total) */
+.header, .footer {
+  width: 100%;
+  border: 2px solid #333333;
+  background-color: #f0f0f0;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
 }
 
-/* 3. Rodapé */
-.footer-box {
-  width: 90%;
-  max-width: 1100px;
-  min-height: 100px;
-  background-color: #0f172a;
-  color: #94a3b8;
-  border-radius: 12px;
+/* 2. O CORPO DO SITE (Inverte a ordem para alinhar igual ao desenho) */
+.principal {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  flex-direction: row; /* Alinha a Sidebar ao lado do Bloco de Conteúdo */
+  flex: 1;             /* Faz o meio esticar para ocupar a tela toda */
+  gap: 15px;
+}
+
+/* 3. BARRA LATERAL (Menu na Esquerda) */
+.app-sidebar {
+  width: 250px;
+  min-height: 300px;
+  border: 2px solid #333333;
+  background-color: #e0e0e0;
+  order: 1; /* Força a sidebar a vir PRIMEIRO (na esquerda) mesmo estando abaixo no HTML */
+}
+
+/* 4. BLOCO DA DIREITA (Agrupa o Banner e os Cards em coluna) */
+.principal-conteudo-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 15px;
+  order: 2; /* Fica à direita da sidebar */
+}
+
+/* 5. HERO BANNER */
+.app-hero-banner {
+  width: 100%;
+  height: 150px;
+  border: 2px solid #333333;
+  background-color: #e0e0e0;
+}
+
+/* 6. CONTAINER DOS PRODUTOS (Moldura dos cards) */
+.app-card {
+  display: flex;
+  flex-direction: row; /* Alinha os 3 cards lado a lado */
+  gap: 15px;
+  width: 100%;
+  border: 2px solid #333333;
+  padding: 15px;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+}
+
+/* Cada um dos 3 Quadrados de Cartão */
+.card-box {
+  flex: 1; /* Distribui o espaço por igual entre os 3 */
+  min-height: 120px;
+  border: 2px dashed #666666;
+  background-color: #ffffff;
 }

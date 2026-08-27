@@ -1,0 +1,22 @@
+<app-header></app-header>
+
+<div class="main-container">
+  <app-sidebar></app-sidebar>
+
+  <main class="content">
+    <app-hero-banner></app-hero-banner>
+
+    <section class="cards-grid">
+@for (prod of produtos; track prod.titulo) {
+  <app-card-product
+    [titulo]="prod.titulo"
+    [descricao]="prod.descricao"
+    [preco]="prod.preco"
+    [imagem]="prod.imagem">
+  </app-card-product>
+}
+    </section>
+  </main>
+</div>
+
+<app-footer></app-footer>
