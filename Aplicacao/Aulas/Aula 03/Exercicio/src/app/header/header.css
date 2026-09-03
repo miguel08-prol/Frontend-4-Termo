@@ -1,11 +1,112 @@
 .header {
-  background: linear-gradient(135deg, #0056b3, #003d80);
-  color: white;
-  padding: 20px;
-  text-align: center;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  background: linear-gradient(135deg, #004b93, #002d5a);
+  color: #ffffff;
+  padding: 18px 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+
+.header-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.header-logo img {
+  max-height: 80px;
+  width: auto;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.header-logo img:hover {
+  transform: scale(1.03);
+}
+
+.header-title {
+  flex-grow: 1;
+  text-align: left;
+  padding-left: 12px;
+  border-left: 3px solid rgba(255, 255, 255, 0.2);
+}
+
 .header h1 {
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   letter-spacing: 0.5px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.header-subtitle {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin: 4px 0 0 0;
+  font-weight: 300;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.header-btn-whatsapp {
+  background-color: #25d366;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+.header-btn-whatsapp:hover {
+  background-color: #1ebe5d;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 850px) {
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .header-title {
+    text-align: center;
+    padding-left: 0;
+    border-left: none;
+    border-top: 2px solid rgba(255, 255, 255, 0.2);
+    padding-top: 12px;
+  }
+
+  .header-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .header-btn-whatsapp {
+    width: 100%;
+    text-align: center;
+  }
 }
